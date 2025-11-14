@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html class="has-background-white">
+
+<head>
+    <title>Bulma Framework Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body class="has-text-centered">
+    <div>
+        <img src="images.png">
+        <h1 class="has-text-weight-bold is-size-1">Dagelijkse Doelstelling Applicatie</h1>
+
+        <article class="message is-warning mx-5 mt-3" id="message">
+            <div class="message-header">
+                <h1 class="has-text-weight-bold is-size-3">Belangrijke Aankondiging</h1>
+                <button class="delete" aria-label="delete" onClick="showorhide()"></button>
+            </div>
+            <div class="message-body is-warning-light">
+                Deze website is een Work in Progress (WIP) deze website is nog niet functioneel en is momenteel alleen visueel.
+            </div>
+        </article>
+
+        <div class="m-5 card">
+            <header class="card-header has-background-black">
+                <p class="has-text-white m-3 has-text-weight-bold">Recente Doelen van Andere gebruikers.</p>
+            </header>
+            <div class="card-content has-background-grey-lighter">
+                <div class="is-flex is-flex-direction-column content is-link has-text-left">
+                    <div class="is-flex m-2">
+                        <img class="mr-4" src="Silly1.png" width="115px" height="115px">
+                        <div class="is-flex is-flex-direction-column">
+                            <h3>Rafael Kes</h3>
+                            <p><span class="has-text-weight-bold">Doelen van de Dag:</span> <br> Navbar afmaken, <br>
+                                Kasper
+                                opofferen voor onze Lord and Saviour Charlie Kirk.</p>
+                        </div>
+                    </div>
+
+                    <div class="is-flex m-2">
+                        <img class="mr-4" src="Silly2.png" width="115px" height="115px">
+                        <div class="is-flex is-flex-direction-column">
+                            <h3>Arne Veltman</h3>
+                            <p><span class="has-text-weight-bold">Doelen van de Dag:</span> <br> Database-Beginner Afronden,
+                                <br>
+                                Explosieven planten binnen de Amerikaanse Embassade.</p>
+                        </div>
+                    </div>
+
+                    <div class="is-flex m-2">
+                        <img class="mr-4" src="Silly3.png" width="115px" height="115px">
+                        <div class="is-flex is-flex-direction-column">
+                            <h3>Kasper de Fouw</h3>
+                            <p><span class="has-text-weight-bold">Doelen van de Dag:</span> <br> Javascript-beginner
+                                Afronden, <br> Cadeautje kopen voor Jairo Hinse.</p>
+                        </div>
+                    </div>
+                    <div class="is-flex m-2">
+                        <img class="mr-4" src="Silly4.png" width="115px" height="115px">
+                        <div class="is-flex is-flex-direction-column">
+                            <h3>Magomed Ismailov</h3>
+                            <p><span class="has-text-weight-bold">Doelen van de Dag:</span> <br> HTML-Beginner
+                                Afronden, <br> De Unie van de Soviet Socialistische Republiek (USSR) opnieuw oprichten</p>
+                        </div>
+                    </div>
+                    <div class="is-flex m-2">
+                        <img class="mr-4" src="Silly5.png" width="115px" height="115px">
+                        <div class="is-flex is-flex-direction-column">
+                            <h3>Jenson Bellaart</h3>
+                            <p><span class="has-text-weight-bold">Doelen van de Dag:</span> <br> PHP-Beginner
+                                Afronden, <br> CS:GO crates openen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="m-5 card">
+        <header class="card-header has-background-black">
+            <p class="has-text-white m-3 has-text-weight-bold">Maak zelf je eigen doel aan.</p>
+        </header>
+        <div class="card-content has-background-grey-lighter">
+            <h2 class="has-text-weight-bold mb-2">Voer de naam van uw doel in:</h2>
+            <input class="input is-black" type="text" placeholder="Jouw Doelnaam hier!">
+            <h2 class="has-text-weight-bold my-2">Voor een Tijd en datum in voor uw doel:</h2>
+            <div class="is-flex is-flex-direction-row">
+                <input class="input is-black mr-3" type="time">
+                <input class="input is-black ml-3" type="date">
+            </div>
+            <input class="mt-4 input is-black" type="submit" value="Maak uw doel aan!">
+        </div>
+    </div>
+    <p id="yes" class="mb-6 has-text-success" style="display: none;">Doel is geaccepteerd.</p>
+    <p id="no" class="mb-6 has-text-danger" style="display: none;">Doel is Afgewezen.</p>
+
+    <div class="m-5 card" id="card">
+        <header class="card-header has-background-black">
+            <p class="has-text-white m-3 has-text-weight-bold">Coaching Dashboard.</p>
+        </header>
+        <div class="card-content has-background-grey-lighter">
+            <div class="is-flex is-flex-direction-row is-align-items-center">
+                <img class="mr-3" src="Silly6.png" width="115px" height="115px">
+                <div class="is-flex is-flex-direction-column is-align-items-flex-start">
+                    <h3 class="has-text-weight-bold is-size-4">Colin Baas</h3>
+                    <p><span class="has-text-weight-bold"><p><span class="has-text-weight-bold">Nieuw Doel:</span> Nieuwe Functie toevoegen aan mijn Website.</p>
+                    <p></P>
+                </div>
+            </div>
+        </div>
+
+        <footer class="card-footer">
+            <a onclick="accept()" class="has-text-weight-bold card-footer-item has-text-success">Accepteer</a>
+            <a class="has-text-weight-bold card-footer-item has-text-warning">Edit</a>
+            <a onclick="decline()" class="has-text-weight-bold card-footer-item has-text-danger">Afwijzen</a>
+        </footer>
+    </div>
+    <footer>
+        <div class="has-background-black">
+            <h3 class="p-2 has-text-white has-text-weight-bold">Door, Hugo Jurriaans Incorporated</h3>
+        </div>
+    </footer>
+
+</body>
+
+</html>
